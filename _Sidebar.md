@@ -1,7 +1,6 @@
 # Overview
 #### :house:[Home](Home) 
 #### 🅱️ [api 명세서](https://github.com/programmer-ground/ProgrammerGround/wiki/api-%EB%AA%85%EC%84%B8%EC%84%9C) 
-#### 💯 [데이터베이스 스키마](https://github.com/boostcamp-2020/IssueTracker-24/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%8A%A4%ED%82%A4%EB%A7%88)
 <details>
  <summary>:smile:일일 회의록</summary>
      <ul>
